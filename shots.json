@@ -1,0 +1,8 @@
+// Screenshot scenes for the entry: name -> ?shot= query used to stage it.
+// Each is a real render of the game (see game/src/shots.js).
+[
+  { "name": "1-start.jpg", "query": "?shot=start&seed=1" },
+  { "name": "2-play.jpg", "query": "?shot=play&seed=1" },
+  { "name": "3-goal.jpg", "query": "?shot=goal&seed=1" },
+  { "name": "4-end.jpg", "query": "?shot=end&seed=2" }
+]
