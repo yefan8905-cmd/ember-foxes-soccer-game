@@ -1,7 +1,11 @@
+[![make.fun · best-soccer-game-20261207-1600](https://make.fun/badge/best-soccer-game-20261207-1600.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![rank](https://make.fun/badge/best-soccer-game-20261207-1600/yefan8905-cmd/ember-foxes-soccer-game/rank.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+[![reward](https://make.fun/badge/best-soccer-game-20261207-1600/yefan8905-cmd/ember-foxes-soccer-game/reward.svg)](https://make.fun/bounty/best-soccer-game-20261207-1600?utm_source=github&utm_medium=readme&utm_campaign=best-soccer-game-20261207-1600)
+
 # Ember Foxes vs Harbor Blues — 5-a-side Soccer
 
 An original 5-a-side soccer game for the make.fun bounty
-"Make the best soccer game" (`best-soccer-game-20261207-1600`).
+"Make the best soccer game" ([best-soccer-game-20261207-1600](https://make.fun/bounty/best-soccer-game-20261207-1600)).
 All art, sounds, names and code are original; no commercial game is copied.
 
 ## How to play
@@ -56,7 +60,6 @@ http://localhost:8080). It plays offline — no network requests.
 
 ## Status
 
-Built locally and verified (see BUILD_LOG.md). No GitHub repository has
-been created and nothing has been submitted — that step needs the owner's
-own make.fun account (Google sign-in), a linked GitHub account and their
-own Solana wallet address for the USDC payout.
+Built locally and verified (see BUILD_LOG.md). Submitted to the make.fun
+"Make the best soccer game" bounty from this repository:
+https://github.com/yefan8905-cmd/ember-foxes-soccer-game
